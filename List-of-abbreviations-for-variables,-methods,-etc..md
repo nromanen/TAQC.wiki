@@ -1,3 +1,6 @@
+# You are free to supplement the list and make suggestions for abbreviations
+
+***
 
 ## btn - button
 ## clk - click
