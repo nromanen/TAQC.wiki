@@ -10,4 +10,17 @@
 *  srch - search
 *  hdn - hidden
 *  rqst - request
+*  toolBar - tbr
+*  link - lnk
+*  label - lb
+*  track - trck
+*  number - nbr
+*  fold - fld
+*  filterBar - fbr
+*  checkbox - chk
+*  status - st
+*  delete - dlt
+*  dispatchTime - disTime
+*  time of delivery - delTime
+*  about - b
 
